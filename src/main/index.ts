@@ -11,7 +11,7 @@ function createWindow(): void {
     height: 800,
     minWidth: 1000,
     minHeight: 650,
-    backgroundColor: '#080611',
+    backgroundColor: '#ffff',
     resizable: true,
     show: false,
     autoHideMenuBar: true,

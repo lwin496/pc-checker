@@ -1,1 +1,22 @@
 @import 'tailwindcss';
+@import '@fontsource/jersey-10';
+@import '@fontsource-variable/pixelify-sans';
+
+@theme {
+  --font-arcade: 'Jersey 10', monospace;
+  --font-pixel: 'Pixelify Sans Variable', monospace;
+  --color-background: #080611;
+  --color-sidebar: #0d091c;
+  --color-panel: #120d24;
+  --color-outline: #8051d5;
+  --color-overview: #ffd32a;
+  --color-cpu: #ff334b;
+  --color-ram: #3478f6;
+  --color-storage: #20d66b;
+  --color-gpu: #a855f7;
+  --color-network: #22d3ee;
+  --color-battery: #ffdf32;
+  --color-temp: #ff8c32;
+  --color-process: #f472b6;
+  --color-system: #6366f1;
+}
